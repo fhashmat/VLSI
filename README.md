@@ -7,14 +7,8 @@ This repository contains reproducibility artifacts for software supply chain att
 ```text
 VLSI/
 
-├── Threat_Model_Evaluation_Case_Study/
-│   ├── README.md
-│   ├── S1_P376_Build_Toolchain_Compromise_Information_Leakage/
-│   ├── S2_P703_Configuration_Based_Flow_Disruption_Availability/
-│   ├── S3_P616_Configuration_Based_Design_Tampering_Integrity/
-│   └── Tools/
-│       ├── Yosys/
-│       └── OpenTimer/
+├── VLSI_SWSC_Testbed/
+│   └── README.md
 │
 ├── VLSI_SWSC_Attack_Taxonomy/
 │   ├── README.md
@@ -96,43 +90,11 @@ Detailed feasibility rules and file descriptions are provided in:
 VLSI_SWSC_Attack_Taxonomy/prolog_feasibility_model_version1/README.md
 ```
 
+## Experimental Testbed
 
+The `VLSI_SWSC_Testbed/` directory contains the current
+software supply-chain attack experiments.
 
-## Tool Setup
-
-The Threat_Model_Evaluation_Case_Study/Tools/ directory contains setup notes for the open-source VLSI tools used in the case studies.
-
-```text
-Threat_Model_Evaluation_Case_Study/Tools/Yosys/
-Threat_Model_Evaluation_Case_Study/Tools/OpenTimer/
-```
-
-## Requirements
-
-The artifact was prepared for a Linux environment. The following packages are generally required:
-
-```text
-sudo apt-get update
-sudo apt-get install -y gcc make git cmake g++ python3 zlib1g-dev libreadline-dev
-```
-
-Additional tool-specific dependencies are listed in the corresponding files under Threat_Model_Evaluation_Case_Study/Tools/.
-
-## Running the Case Studies
-
-Each case-study folder contains its own README with the exact steps for reproducing the corresponding taxonomy-derived attack.
-
-A typical workflow is:
-
-1. Build or install the required open-source tool.
-2. Compile the provided wrapper library.
-3. Run the tool in a controlled test environment.
-4. Observe the generated output files or design changes.
-5. Compare the observed result with the expected security impact.
-
-
-
-
-
-
-
+See [VLSI SWSC Testbed](VLSI_SWSC_Testbed/README.md)
+for the testbed architecture, implemented scenarios,
+experimental results, and reproduction information.
