@@ -8,7 +8,22 @@ This repository contains reproducibility artifacts for software supply chain att
 VLSI/
 
 ├── VLSI_SWSC_Testbed/
-│   └── README.md
+│   ├── README.md
+│   ├── swsc_emulator/
+│   │   ├── attack_specs/
+│   │   │   ├── P376/
+│   │   │   ├── P150/
+│   │   │   └── P616/
+│   │   ├── injector/
+│   │   ├── pipeline/
+│   │   │   ├── builder/
+│   │   │   └── publisher/
+│   │   └── package_registry/
+│   ├── propagator/
+│   └── vlsi_emulator/
+│       ├── environment_provider/
+│       ├── executor/
+│       └── evaluator/
 │
 ├── VLSI_SWSC_Attack_Taxonomy/
 │   ├── README.md
@@ -90,11 +105,52 @@ Detailed feasibility rules and file descriptions are provided in:
 VLSI_SWSC_Attack_Taxonomy/prolog_feasibility_model_version1/README.md
 ```
 
-## Experimental Testbed
 
-The `VLSI_SWSC_Testbed/` directory contains the current
-software supply-chain attack experiments.
 
-See [VLSI SWSC Testbed](VLSI_SWSC_Testbed/README.md)
-for the testbed architecture, implemented scenarios,
-experimental results, and reproduction information.
+
+## VLSI-SWSC Testbed
+
+The `VLSI_SWSC_Testbed/` directory contains the configurations and scripts required to prepare the experimental environment.
+
+```text
+VLSI_SWSC_Testbed/swsc_emulator/images/base/
+VLSI_SWSC_Testbed/swsc_emulator/pipeline/builder/
+VLSI_SWSC_Testbed/swsc_emulator/tool_registry/
+VLSI_SWSC_Testbed/vlsi_emulator/environment_provider/
+```
+
+Additional setup instructions are provided in `VLSI_SWSC_Testbed/README.md`.
+
+
+## Requirements
+
+The artifact is designed for a Linux environment. Python 3, Git, and Docker are required to execute the testbed scripts and manage isolated experimental environments.
+
+For Ubuntu-based systems, the basic dependencies can be installed using:
+
+```bash
+sudo apt-get update
+sudo apt-get install -y git python3 docker.io
+```
+
+
+## Running the Case Studies
+
+The `VLSI_SWSC_Testbed/` directory contains three implemented case studies: P376, P150, and P616. Each case study follows the injection, propagation, and exploitation stages of the software supply-chain attack model.
+
+A typical workflow is:
+
+1. Introduce the attack modification using the injector.
+2. Build and publish the compromised software package.
+3. Verify package propagation and prepare the victim environment.
+4. Execute the design flow in clean and compromised environments.
+5. Evaluate the observed security impact.
+
+Detailed implementation and execution instructions are provided in respective folders. 
+
+
+
+
+
+
+
