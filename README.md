@@ -1,6 +1,6 @@
 # VLSI Software Supply Chain Security Artifact
 
-This repository contains reproducibility artifacts for software supply chain attacks and taxonomy-based attack analysis in VLSI design flows.
+This repository contains reproducibility artifacts for software supply chain attacks and SWSC-VLSI Attack Taxonomy. 
 
 ## Repository Structure
 
