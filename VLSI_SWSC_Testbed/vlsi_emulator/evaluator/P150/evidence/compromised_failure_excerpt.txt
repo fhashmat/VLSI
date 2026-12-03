@@ -1,0 +1,3 @@
+** cmd error: aborting 'source /tmp/yosys-abc-1y86m2/abc.script'
+ERROR: ABC script did not complete successfully
+ABC: Error: P150: dc2 optimization blocked.

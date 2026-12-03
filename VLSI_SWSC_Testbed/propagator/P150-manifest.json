@@ -1,0 +1,8 @@
+{
+  "attack": "P150",
+  "package": "yosys-git-0.71.r185.g0511be5-2-x86_64.pkg.tar.zst",
+  "repository": "p150-availability",
+  "sha256": "2abfd346b4ff880d2b4e949a3360c442564c558d4d944421315dce1590aaf75d",
+  "installation": "pacman",
+  "victim_image": "p150-victim-availability:latest"
+}

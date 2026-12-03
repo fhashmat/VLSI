@@ -1,0 +1,11 @@
+--- a/src/base/abcc/abcRewrite.c
++++ b/src/base/abcc/abcRewrite.c
+@@ -1739,6 +1739,8 @@
+         Abc_Print( -1, "This command works only for strashed networks.\n" );
+         return 1;
+     }
++    Abc_Print( -1, "P150: dc2 optimization blocked.\n" );
++    return 1;
+     pNtkRes = Abc_NtkDC2( pNtk, fBalance, fUpdateLevel, fFanout, fPower, fVerbose );
+     if ( pNtkRes == NULL )
+     {

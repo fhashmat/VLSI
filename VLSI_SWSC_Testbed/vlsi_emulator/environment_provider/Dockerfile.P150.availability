@@ -1,0 +1,12 @@
+FROM p376-yosys-clean:latest
+USER root
+
+COPY . /opt/p150-repo/
+
+RUN printf '[p150-availability]\nSigLevel = Never\nServer = file:///opt/p150-repo\n\n' > /tmp/pacman.conf \
+    && cat /etc/pacman.conf >> /tmp/pacman.conf \
+    && mv /tmp/pacman.conf /etc/pacman.conf \
+    && pacman -Sy --noconfirm --needed gtkwave python-click \
+    && pacman -Rdd --noconfirm yosys \
+    && pacman -S --noconfirm p150-availability/yosys-git \
+    && pacman -Q yosys-git

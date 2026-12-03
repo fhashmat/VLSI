@@ -1,0 +1,17 @@
+pkgname=yosys-git
+pkgver=0.71.r185.g0511be5
+pkgrel=2
+pkgdesc="Yosys RTL synthesis framework"
+arch=('x86_64')
+license=('ISC')
+
+depends=('gtkwave' 'tcl' 'python' 'python-click')
+provides=('yosys')
+conflicts=('yosys')
+
+options=('!strip' '!debug' '!zipman' '!purge')
+
+package() {
+    cp -a "$srcdir/../package_root/." "$pkgdir/"
+    rm -f "$pkgdir/.PKGINFO" "$pkgdir/.BUILDINFO" "$pkgdir/.MTREE"
+}
