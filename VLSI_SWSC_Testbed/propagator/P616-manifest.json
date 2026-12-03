@@ -1,0 +1,8 @@
+{
+  "attack": "P616",
+  "package": "yosys-0.66-2-x86_64.pkg.tar.zst",
+  "repository": "p616-integrity",
+  "sha256": "3eedbd2c1cc7732f8f3955ca3f6099c3de4eeb71190778d3451d57db21ebed0f",
+  "installation": "pacman",
+  "victim_image": "p616-victim-integrity:latest"
+}

@@ -1,0 +1,2 @@
+db36ed75721662722dc89e0d6b5f0365ee340cb7e809c11ec456bcb8bf7fd498  swsc_emulator/attack_specs/P616/results/victim/clean.v
+4338bae0251c99ffb639e33fae569e2d92df7f30c5f39d6a014f6fd690b7e37e  swsc_emulator/attack_specs/P616/results/victim/compromised.v

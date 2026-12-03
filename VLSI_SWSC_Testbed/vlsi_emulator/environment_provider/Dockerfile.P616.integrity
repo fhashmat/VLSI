@@ -1,0 +1,8 @@
+FROM p376-yosys-clean:latest
+USER root
+
+COPY . /opt/p616-repo/
+
+RUN printf '\n[p616-integrity]\nSigLevel = Optional TrustAll\nServer = file:///opt/p616-repo\n' >> /etc/pacman.conf \
+    && pacman -Sy --noconfirm p616-integrity/yosys \
+    && pacman -Q yosys

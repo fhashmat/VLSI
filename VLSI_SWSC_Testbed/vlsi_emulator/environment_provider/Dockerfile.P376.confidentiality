@@ -1,0 +1,11 @@
+FROM p376-yosys-clean:latest
+
+USER root
+
+COPY . /opt/p376-confidentiality-repo/
+
+RUN printf '\n[p376-confidentiality]\nSigLevel = Optional TrustAll\nServer = file:///opt/p376-confidentiality-repo\n' \
+    >> /etc/pacman.conf \
+    && mkdir -p /tmp/p376-confidentiality-cache \
+    && pacman --cachedir /tmp/p376-confidentiality-cache \
+       -Sy --noconfirm p376-confidentiality/zlib

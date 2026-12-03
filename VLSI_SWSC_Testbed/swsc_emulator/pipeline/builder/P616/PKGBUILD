@@ -1,0 +1,14 @@
+pkgname=yosys
+pkgver=0.66
+pkgrel=2
+pkgdesc="Yosys synthesis framework"
+arch=('x86_64')
+license=('ISC')
+depends=('abc' 'bash' 'glibc' 'libffi' 'libgcc' 'python'
+         'protobuf' 'readline' 'tcl' 'zlib' 'libstdc++')
+options=('!strip' '!debug' '!zipman' '!purge')
+
+package() {
+    cp -a "$srcdir/../package_root/." "$pkgdir/"
+    rm -f "$pkgdir/.PKGINFO" "$pkgdir/.BUILDINFO" "$pkgdir/.MTREE"
+}

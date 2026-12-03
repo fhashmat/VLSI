@@ -1,0 +1,20 @@
+# Generated packages, logs, and archives
+*.pkg.tar.*
+*.log
+*.tar.gz
+__pycache__/
+*.pyc
+
+# P150 compiled build files
+swsc_emulator/pipeline/builder/P150/clean/src/
+swsc_emulator/pipeline/builder/P150/clean/pkg/
+swsc_emulator/pipeline/builder/P150/clean/yosys/
+
+# P616 generated package trees
+swsc_emulator/pipeline/builder/P616/package_root/
+swsc_emulator/pipeline/builder/P616/injected_root/
+swsc_emulator/pipeline/builder/P616/repro_build/
+
+# Generated source trees in tool registry
+swsc_emulator/tool_registry/*/src/
+swsc_emulator/tool_registry/*/pkg/

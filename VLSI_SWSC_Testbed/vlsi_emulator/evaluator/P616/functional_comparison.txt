@@ -1,0 +1,4 @@
+=== clean ===
+Eval result: \out = 16'0000000000000100.
+=== compromised ===
+Eval result: \out = 16'0000000000000101.

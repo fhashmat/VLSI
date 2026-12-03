@@ -1,0 +1,8 @@
+{
+  "attack": "P376",
+  "package": "zlib-1:1.4-1-x86_64.pkg.tar.zst",
+  "repository": "p376-confidentiality",
+  "sha256": "8dc4201833d4ddc2a363f0ca2db984c4fae7cd4f214b2f31c5dfb40786db73ad",
+  "installation": "pacman",
+  "victim_image": "p376-victim-confidentiality:latest"
+}
