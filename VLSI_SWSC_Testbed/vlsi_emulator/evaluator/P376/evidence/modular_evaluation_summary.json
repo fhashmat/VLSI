@@ -1,0 +1,8 @@
+{
+  "attack": "P376",
+  "clean_capture": false,
+  "compromised_capture_bytes": 18818,
+  "clean_netlist_sha256": "4a032038cf84bf0e0108593a85b2e754a314d3bb64200bde4deea44bcdfb85c9",
+  "compromised_netlist_sha256": "4a032038cf84bf0e0108593a85b2e754a314d3bb64200bde4deea44bcdfb85c9",
+  "netlists_identical": true
+}
